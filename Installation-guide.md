@@ -7,7 +7,7 @@ wget https://github.com/kerel-fs/pkg-rtlsdr-ogn/releases/download/debian%2F0.2.6
 # Install the required packages
 sudo dpkg -i librtlsdr0_0.7.0_armhf.deb 
 sudo dpkg -i rtl-sdr_0.7.0_armhf.deb 
-sudo dpkg -i rtlsdr-ogn_0.2.6.git547e6aa-2_armhf.deb
+sudo dpkg -i rtlsdr-ogn_0.2.6.git547e6aa-3_armhf.deb
 
 # Edit your receiver configuration file at /etc/rtlsdr-ogn.conf
 nano /etc/rtlsdr-ogn.conf
