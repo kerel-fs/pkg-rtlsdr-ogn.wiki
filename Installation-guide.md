@@ -1,0 +1,20 @@
+```bash
+# Download the required packages
+wget https://github.com/librtlsdr/librtlsdr/releases/download/v0.7.0/librtlsdr0_0.7.0_armhf.deb
+wget https://github.com/librtlsdr/librtlsdr/releases/download/v0.7.0/rtl-sdr_0.7.0_armhf.deb
+wget https://github.com/kerel-fs/pkg-rtlsdr-ogn/releases/download/debian%2F0.2.6-git547e6aa-2/rtlsdr-ogn_0.2.6.git547e6aa-2_armhf.deb
+
+# Install the required packages
+sudo dpkg -i librtlsdr0_0.7.0_armhf.deb 
+sudo dpkg -i rtl-sdr_0.7.0_armhf.deb 
+sudo dpkg -i rtlsdr-ogn_0.2.6.git547e6aa-2_armhf.deb
+
+# Edit your receiver configuration file at /etc/rtlsdr-ogn.conf
+nano /etc/rtlsdr-ogn.conf
+
+# Start your receiver services
+sudo systemctl start ogn-rf ogn-decode
+
+# Print the current status of your receiver services
+sudo systemctl status ogn-rf ogn-decode
+```
