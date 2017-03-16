@@ -1,4 +1,7 @@
 ```bash
+# Install dependencies
+sudo apt-get install libconfig9 libfftw3-double3 libfftw3-single3 libjpeg62-turbo libjpeg8
+
 # Download the required packages (armhf/Raspberry Pi)
 wget https://github.com/librtlsdr/librtlsdr/releases/download/v0.7.0/librtlsdr0_0.7.0_armhf.deb
 wget https://github.com/librtlsdr/librtlsdr/releases/download/v0.7.0/rtl-sdr_0.7.0_armhf.deb
