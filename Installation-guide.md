@@ -13,7 +13,12 @@ sudo dpkg -i rtl-sdr_0.7.0_armhf.deb
 sudo dpkg -i rtlsdr-ogn_0.2.6.git547e6aa-3_armhf.deb
 
 # Install the kernel module blacklist (see also https://github.com/librtlsdr/librtlsdr/issues/49)
-# TODO
+# Create the file /etc/modprobe.d/dvb-blacklist.conf and add the following lines:
+ blacklist r820t
+ blacklist rtl2832
+ blacklist rtl2830
+ blacklist dvb_usb_rtl28xxu
+
 
 # Edit your receiver configuration file at /etc/rtlsdr-ogn.conf
 nano /etc/rtlsdr-ogn.conf
