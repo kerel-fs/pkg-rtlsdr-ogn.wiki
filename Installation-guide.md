@@ -12,6 +12,9 @@ sudo dpkg -i librtlsdr0_0.7.0_armhf.deb
 sudo dpkg -i rtl-sdr_0.7.0_armhf.deb 
 sudo dpkg -i rtlsdr-ogn_0.2.6.git547e6aa-3_armhf.deb
 
+# Install the kernel module blacklist (see also https://github.com/librtlsdr/librtlsdr/issues/49)
+# TODO
+
 # Edit your receiver configuration file at /etc/rtlsdr-ogn.conf
 nano /etc/rtlsdr-ogn.conf
 
